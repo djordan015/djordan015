@@ -20,5 +20,3 @@ Right now, I’m building apps with SwiftUI and expanding my skills in machine l
 
 I’m eager to apply my skills to impactful software engineering challenges, grow through collaboration, and contribute to mission-driven work. Always open to connecting with peers, mentors, and opportunities in software engineering.
 
-### 🍱 What I’m currently working on 💆🏿‍♂️
-Potluck - A recipe management app that allows user to manage their creations, share them with friends, and generate new recipes utilizing Google's Gemini LLM

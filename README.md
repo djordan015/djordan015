@@ -14,9 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I’m a graduate student at RIT studying Computer Science, passionate about breaking into the tech industry and building software that solves real-world problems at the intersection of data, machine learning, and user experience.
+I am a recent MS Computer Science graduate from RIT, exploring how technology can help people grow and improve their own lives and the live of those around them.
 
-Right now, I’m building apps with SwiftUI and expanding my skills in machine learning and data science.
-
-I’m eager to apply my skills to impactful software engineering challenges, grow through collaboration, and contribute to mission-driven work. Always open to connecting with peers, mentors, and opportunities in software engineering.
-
+ My core focus is Data Science and Machine Learning, and I am continuously learning and expanding my knowledge in building AI and agentic applications. Whether professionally or through personal and community projects, I am excited to build tools that create a real, positive impact.
